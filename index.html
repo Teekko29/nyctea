@@ -2,13 +2,72 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Mein Discord-Server</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NYCTEA – Discord Community</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #0b1020;
+            color: #edf2ff;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        .banner {
+            display: block;
+            width: 100%;
+            max-width: 1200px;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 6vw, 40px);
+        }
+
+        p {
+            color: #b8c4db;
+            line-height: 1.6;
+        }
+
+        iframe {
+            display: block;
+            max-width: 100%;
+            margin: 30px auto;
+            border: none;
+            border-radius: 12px;
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Willkommen auf unserer Website!</h1>
-    <p>Hier siehst du unseren Discord-Server:</p>
+    <img
+        class="banner"
+        src="Nyctea_Banner.png"
+        alt="NYCTEA Banner"
+    >
 
-    <iframe src="https://discord.com/widget?id=311553876350337024&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+    <main>
+        <h1>Willkommen bei NYCTEA</h1>
+        <p>Gemeinsam spielen, austauschen und neue Leute kennenlernen.</p>
 
+        <h2>Unsere Community</h2>
+        <p>Schau auf unserem Discord-Server vorbei!</p>
+
+        <iframe
+            src="https://discord.com/widget?id=311553876350337024&theme=dark"
+            title="NYCTEA Discord-Server"
+            width="350"
+            height="500"
+            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+        ></iframe>
+    </main>
 </body>
 </html>
